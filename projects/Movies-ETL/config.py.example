@@ -1,0 +1,5 @@
+"""Copy to config.py locally and provide the password through the environment."""
+
+import os
+
+db_password = os.environ["MOVIES_ETL_DB_PASSWORD"]
