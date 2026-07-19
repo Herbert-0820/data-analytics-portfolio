@@ -1,0 +1,32 @@
+name: Project bug
+description: Report a reproducible problem in a portfolio project
+title: "[Project]: "
+labels: [bug]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Name or path of the affected project.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Include commands, inputs, and relevant environment details.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste sanitized logs. Never include credentials or private data.
+      render: shell
